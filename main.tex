@@ -101,12 +101,6 @@
     \resumeSubheading
       {University of Michigan}{Ann Arbor, MI}
       {Bachelor of Science in Computer Science, Minor in Entrepreneurship}{Aug. 2020 -- May 2024}
-  \resumeSubHeadingListEnd
-   \begin{itemize}[leftmargin=0.15in, label={}]
-    \small{\item{
-     \textbf{GPA}{: 3.50/4.00 } \\
-     \textbf{Relevant Coursework}{: Data Structures and Algorithms, Computer Architecture, Web Systems, Database Management Systems, Computer Vision, Mobile App Development } \\
-    }}
  \end{itemize}
 
 
@@ -114,17 +108,27 @@
 \section{Experience}
   \resumeSubHeadingListStart
 
-\resumeSubheading
-  {Application Developer}{August 2024 -- Present}
-  {NFI Industries}{Camden, NJ}
-  \resumeItemListStart
-    \resumeItem{Built a progressive web app in Next.js and TypeScript, enabling 550+ employees to monitor 13,000+ tractor and trailer locations and routes, improving fleet tracking and trip planning.}
-    \resumeItem{Engineered 20+ REST APIs, background workers, and test pipelines, cutting critical endpoint latency by 40\% and improving reliability across the stack.}
-    \resumeItem{Led architecture decisions for API schemas, data ingestion, and Redis caching, optimizing scalability, performance, and maintainability.}
-    \resumeItem{Implemented GitHub Actions pipelines to build and deploy microservices to OpenShift Development, QA, and Production environments, automating deployments and reducing errors.}
-    \resumeItem{Managed tasks and sprints in Jira, ensuring timely delivery and cross-team collaboration.}
-    \resumeItem{Developed Azure-hosted ETL pipelines integrating operational data with large language models, enabling automated insights for internal analytics.}
-  \resumeItemListEnd
+    \resumeSubheading
+      {Application Developer}{August 2024 -- Present}
+      {NFI Industries}{Camden, NJ}
+      \resumeItemListStart
+        \resumeItem{Built a progressive web app in Next.js and TypeScript, enabling 550+ employees to monitor 13,000+ tractor and trailer locations and routes, improving fleet tracking and trip planning.}
+        \resumeItem{Engineered 20+ REST APIs, background workers, and test pipelines, cutting critical endpoint latency by 40\% and improving reliability across the stack.}
+        \resumeItem{Designed event-driven GPS processing architecture using RabbitMQ for asynchronous ingestion and Redis for real-time caching of individual pings, reducing database load and improving scalability under high-volume traffic.}
+        \resumeItem{Implemented GitHub Actions pipelines for multi-environment OpenShift deployments, enforcing automated unit tests, consolidating error reporting, and transforming manual releases into predictable, repeatable workflows.}
+        \resumeItem{Transformed over 250 monthly unstructured driver exit interviews into structured, analytics-ready data by architecting an AI-powered Azure pipeline (Logic Apps → Azure Functions → GPT-4o → Data Factory → SQL Server), unlocking previously unavailable retention insights.}
+        \resumeItem{Implemented GPT-4o-powered natural language processing within Azure Functions to summarize free-text responses and quantify ranked exit reasons, converting qualitative feedback into measurable workforce KPIs.}
+        \resumeItem{Delivered SQL-backed Power BI dashboards enabling leadership to identify top attrition drivers and influence targeted retention initiatives, accelerating data-driven operational decisions.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Information Technology Desktop Support Specialist}{June 2023 -- August 2023}
+      {Southeastern Pennsylvania Transportation Authority (SEPTA)}{Philadelphia, PA}
+      \resumeItemListStart
+        \resumeItem{Provided Tier I/II technical support for 600+ enterprise users, resolving system, network, and authentication issues while maintaining operational continuity across headquarters.}
+        \resumeItem{Supported account and identity-related troubleshooting across distributed office locations, gaining experience in enterprise-scale systems and user lifecycle management.}
+        \resumeItem{Assisted in enterprise device provisioning and imaging workflows, deploying 50+ endpoints integrated with cloud-based Avaya communication infrastructure.}
+      \resumeItemListEnd
 
     \resumeSubheading
       {Programming Instructor}{May 2022 -- August 2022}
@@ -141,14 +145,6 @@
 %-----------PROJECTS-----------
 \section{Projects}
     \resumeSubHeadingListStart
-
-      \resumeProjectHeading
-        {\textbf{NFI Driver Retention Pipeline} $|$ \emph{Python, Azure (Logic Apps, Functions, Data Factory)}}{April 2025 -- Present}
-        \resumeItemListStart
-          \resumeItem{Built an Azure-hosted ETL pipeline triggered by incoming emails containing unstructured Driver Exit Interview data, automating data ingestion and processing.}
-          \resumeItem{Processed free-text responses with an Azure Function and GPT-4o, generating concise summaries and ranking predefined reasons for driver exits by percentage.}
-          \resumeItem{Inserted structured results into SQL Server for reporting in Power BI, enabling management to quickly identify key retention issues and take action.}
-        \resumeItemListEnd
 
       \resumeProjectHeading
         {\textbf{Banter} $|$ \emph{Python, Flask, SwiftUI, SQLite, AWS EC2}}{September 2023 -- January 2024}
